@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>untuk sayanggg 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#090b18;
+color:white;
+overflow-x:hidden;
+}
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-2;
+overflow:hidden;
+}
+
+.orb{
+position:absolute;
+border-radius:50%;
+filter:blur(90px);
+opacity:.5;
+animation:float 10s infinite ease-in-out;
+}
+
+.orb:nth-child(1){
+width:300px;
+height:300px;
+background:#ff74b1;
+top:-50px;
+left:-50px;
+}
+
+.orb:nth-child(2){
+width:350px;
+height:350px;
+background:#7a5cff;
+right:-100px;
+top:150px;
+animation-delay:2s;
+}
+
+.orb:nth-child(3){
+width:250px;
+height:250px;
+background:#62d6ff;
+bottom:-80px;
+left:30%;
+animation-delay:4s;
+}
+
+@keyframes float{
+50%{
+transform:translateY(50px) translateX(30px);
+}
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+}
+
+.typing{
+font-size:4rem;
+font-weight:700;
+min-height:90px;
+}
+
+.cursor{
+animation:blink .8s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:0;
+}
+}
+
+.sub{
+margin-top:20px;
+font-size:1.1rem;
+opacity:.85;
+max-width:600px;
+line-height:1.8;
+}
+
+.btn{
+margin-top:40px;
+padding:16px 35px;
+border:none;
+border-radius:100px;
+background:linear-gradient(135deg,#ff74b1,#ff4f93);
+color:white;
+font-size:1rem;
+cursor:pointer;
+box-shadow:0 0 30px rgba(255,116,177,.4);
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.section{
+padding:100px 20px;
+display:flex;
+justify-content:center;
+}
+
+.letter{
+width:100%;
+max-width:850px;
+background:rgba(255,255,255,.06);
+backdrop-filter:blur(18px);
+padding:40px;
+border-radius:30px;
+line-height:2;
+font-size:1.05rem;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.letter p {
+margin-bottom: 24px;
+}
+
+.title{
+font-size:2rem;
+margin-bottom:25px;
+font-weight:600;
+}
+
+.title-spacing {
+margin-top: 40px;
+}
+
+/* KODE BARU: Gaya tulisan untuk sub-judul harapan kedepannya */
+.sub-title {
+font-size: 1.2rem;
+font-weight: 600;
+letter-spacing: 1px;
+margin-top: 40px;
+margin-bottom: 15px;
+color: #ff74b1; /* Memberikan sedikit sentuhan warna pink soft agar lebih manis */
+}
+
+.wishes{
+margin-top:15px; /* Disesuaikan agar pas dengan jarak judul di atasnya */
+}
+
+.item{
+margin:18px 0;
+padding:15px 20px;
+background:rgba(255,255,255,.05);
+border-radius:15px;
+}
+
+.final{
+text-align:center;
+padding:120px 20px;
+}
+
+.final h2{
+font-size:2.4rem;
+margin-bottom:20px;
+}
+
+.hearts{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:up 5s linear forwards;
+}
+
+@keyframes up{
+0%{
+opacity:0;
+transform:translateY(0) scale(.5);
+}
+15%{
+opacity:1;
+}
+100%{
+opacity:0;
+transform:translateY(-100vh) scale(1.5);
+}
+}
+
+@media(max-width:768px){
+.typing{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg">
+<div class="orb"></div>
+<div class="orb"></div>
+<div class="orb"></div>
+</div>
+
+<div class="hearts" id="hearts"></div>
+
+<section class="hero">
+
+<h1 class="typing">
+<span id="typing"></span><span class="cursor">|</span>
+</h1>
+
+<p class="sub">
+ada sesuatu yang pengen aku sampein buat kamu hari ini 🤍
+</p>
+
+<button class="btn" onclick="document.getElementById('surat').scrollIntoView()">
+buka pelan-pelan yaa ✨
+</button>
+
+</section>
+
+<section class="section" id="surat">
+
+<div class="letter">
+
+<div class="title">
+akooo mww ucapinnn something🤍
+</div>
+
+<p>
+selamat ulang tahun yaa sayangnyaa akuuu 🫶
+</p>
+
+<p>
+tepattt padaaa hari iniiii kamooo udaaa menginjakkk usiaaa 17 tahunnn, 
+</p>
+
+<p>
+and i hope bahagiaaa kamuuu jugaaa bertambahhh layaknyaaa umurr kamuu yg jugaaa bertambahhh hariii iniii
+</p>
+
+<p>
+akooo cumaaa maooo billinggg makasiee yaaaa sudaaa hadirrrr dannn jadiii salahhhh satuuuu alasannn mengapaaa hariiii harikuuu terasaaa lebihhh indahhh.
+</p>
+
+<div class="title title-spacing">
+pesannnn buatt kamoo🤍
+</div>
+
+<p>
+i always support whatever choice u make, as long as its good for u beloved🤍🤍🤍
+</p>
+
+<p>
+1 lagiiii sayanggg, kamuuu gaboleee ngerendahinn diriiiii kamooo sendiriii lagiii yaaaa? kamuuu adalahhh oranggg yangg palingggg berhargaaa buattt akuuuu.
+</p>
+
+<p>
+akuuu sediii tauuu kalo misall kamuuu sampe ngerendahinnn dirii kamuuu sendiriii, apalagiii sampeee bilang kamuuu enggaaa se worth it ituuu buattt akuuu.
+</p>
+
+<p>
+ingattt yaa!!! gaadaa alesannn buattt akuuu untuk ninggalin kamuuu, u are perfect🤍
+</p>
+
+<div class="sub-title">
+HARAPAN KEDEPANNYA:
+</div>
+
+<div class="wishes">
+
+<div class="item">✨ lebih banyak ketawa</div>
+
+<div class="item">🌷 lebih cedikittt sediii</div>
+
+<div class="item">🤍 lebih banyaaa hal baikk</div>
+
+<div class="item">🌙 boboo lebih nyenyak</div>
+
+<div class="item">⭐ semua impian kamoo pelann" jadi nyataaa</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<h2>
+SEKALI LAGII,<br>
+selamat ulang tahun yaa sayanggg 🤍
+</h2>
+
+<p>
+semoga tahun ini jadi tahun terbaik dalam hidup kamoo.
+dan smogaaa senyummmm kamoo gapernah pudarr yaa☹️
+</p>
+
+<br><br>
+
+<button class="btn" onclick="loveRain()">
+klikkk kaloo maoo peyukk virtualll 🫂
+</button>
+
+</section>
+
+<script>
+const text = "hey, sayanggg...";
+let i = 0;
+
+function typing(){
+if(i < text.length){
+document.getElementById("typing").innerHTML += text.charAt(i);
+i++;
+setTimeout(typing,120);
+}
+}
+
+typing();
+
+function loveRain(){
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML=[
+"❤️","🤍","🩷","💖","💕"
+][Math.floor(Math.random()*5)];
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.bottom="-50px";
+
+heart.style.fontSize=
+(20+Math.random()*25)+"px";
+
+heart.style.animationDuration=
+(3+Math.random()*3)+"s";
+
+document.getElementById("hearts").appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+
+}
+}
+</script>
+
+</body>
+</html>
